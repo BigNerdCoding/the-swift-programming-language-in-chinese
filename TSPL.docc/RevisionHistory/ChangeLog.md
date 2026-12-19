@@ -2,6 +2,29 @@
 
 查看 SwiftGG 中文翻译版的更新记录。
 
+## December 4, 2026
+
+### V6.4.0
+
+- **新增**: 同步官方 Swift 6.4 版本，翻译新增内容：原始标识符（<doc:LexicalStructure#标识符>）、具有父类要求的协议（<doc:Protocols#类专属的协议>）、Body 宏（<doc:Attributes#attached>）
+- **新增**: 官方修订历史中 Swift 6.3 与 Swift 6.4 的条目
+- **改进**: 同步官方的代码示例与 API 链接更新，移除已由官方删除的「语法总结」章节入口
+- **改进**: 修复多处指向「对协议的隐式遵循」一节的失效链接
+- **改进**: 修复 README 中失效的链接，更新当前翻译状态与贡献流程
+
+### V6.2.4
+
+- **修复**: 修复「并发」章节中代码块显示错乱、`@MainActor` 示例无法正常渲染的问题（[#1429](https://github.com/SwiftGGTeam/the-swift-programming-language-in-chinese/issues/1429)）
+- **改进**: 补充「不透明类型」章节中关于存在类型嵌套调用的译者注，说明 Swift 5.7 起 [SE-0352](https://github.com/swiftlang/swift-evolution/blob/main/proposals/0352-implicit-open-existentials.md) 带来的变化（[#1412](https://github.com/SwiftGGTeam/the-swift-programming-language-in-chinese/issues/1412)）
+- **改进**: 修正 README 中本地预览文档的命令路径（[#1430](https://github.com/SwiftGGTeam/the-swift-programming-language-in-chinese/issues/1430)）
+- **改进**: 移除页面顶部的推广横幅
+- **开发**: 推送到主分支后自动部署文档站点
+
+## April 6, 2026
+
+- **新增**: 翻译版更新日志页面
+- **改进**: 更新导航栏中翻译组的链接
+
 ## February 10, 2026
 
 ### V6.2.3

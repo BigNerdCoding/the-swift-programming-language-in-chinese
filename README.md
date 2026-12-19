@@ -1,12 +1,5 @@
 # The Swift Programming Language (Simplified Chinese Version by SwiftGG)
 
-![](https://doc.swiftgg.team/images/org.swift.tspl/banner.jpg)
-🚀 MiniMax Token Plan 惊喜上线！新增语音、音乐、视频和图片生成权益。邀请好友享双重好礼，助力开发体验！
-好友立享 8.8折 专属优惠 + Builder 权益，你赢返利 + 社区特权！
-[👉 立即参与](https://platform.minimaxi.com/subscribe/token-plan?code=FFaI9OHtgF&source=link)
-
----
-
 [English Version](#english-version) | [中文版本](#中文版本)
 
 ## English Version
@@ -20,7 +13,7 @@ This repository includes the latest version of TSPL, as well as Simplified Chine
 
 ## Building
 
-Clone this repository and run `docc preview swift-6.docc`
+Clone this repository and run `docc preview TSPL.docc`
 in this repository's root directory.
 
 After running DocC, open the link that `docc` outputs
@@ -28,14 +21,14 @@ to display a local preview in your browser.
 
 ## Current Status
 
-- Latest English version of The Swift Programming Language. [Latest commit: 11a2b29][11a2b29]
-- Corresponding Simplified Chinese translations (in progress and archived):
-  - Swift 6 beta (currently in translation)
+- Synced with the English version of The Swift Programming Language for Swift 6.4 ([swift-6.4-fcs][upstream-tag]).
+- Corresponding Simplified Chinese translations:
+  - Swift 6.4 (current version, read it at [doc.swiftgg.team][site])
   - Swift 5.x and earlier versions (available for reading on [GitBook][legacy-documentations])
 
 ## How to Contribute
 
-1. Fork this repository to your account. Claim a translation task labeled as `Swift x translation` in the issues. Create a branch in your forked repository corresponding to the issue, setting the source branch to the current Swift version being translated (e.g., swift-6-beta-translation).
+1. Fork this repository to your account. Claim a translation task labeled as `Swift x translation` in the issues. Create a branch from `main` in your forked repository for the issue.
 
 2. Install the `docc` command-line tool by either downloading the toolchain from Swift.org or installing Xcode.
 
@@ -48,9 +41,9 @@ to display a local preview in your browser.
 > includes that directory.
 >
 > If you installed DocC by downloading Xcode,
-> run `xcrun docc preview swift-6.docc` instead.
+> run `xcrun docc preview TSPL.docc` instead.
 
-3. Replace the content of the original Markdown file with your Chinese translation, following the terminology table below and the [SwiftGG style guide][swiftgg-style-guide]. Submit your translation through a Pull Request. Once verified by SwiftGG members, it will be merged into the current translation branch.
+3. Replace the content of the original Markdown file with your Chinese translation, following the terminology table below and the [SwiftGG style guide][swiftgg-style-guide]. Submit your translation through a Pull Request. Once verified by SwiftGG members, it will be merged into `main`.
 
 ## Contributors
 
@@ -66,20 +59,20 @@ We extend our heartfelt thanks to all our contributors. You can find the [list o
 
 ## 构建
 
-克隆此仓库并在仓库根目录运行 `docc preview swift-6.docc`。
+克隆此仓库并在仓库根目录运行 `docc preview TSPL.docc`。
 
 运行 DocC 后，打开 `docc` 输出的链接，即可在浏览器中显示本地预览。
 
 ## 当前状态
 
-- The Swift Programming Language 的最新英文版本。[最新提交: 378f76a][https://github.com/swiftlang/swift-book/commit/378f76a4a0fb29cd72722686f78cb7c097437796] 
-- 对应的简体中文翻译 (进行中和已归档)：
-  - Swift 6 beta (当前正在翻译)
+- 已同步至 Swift 6.4 版 The Swift Programming Language 英文原版（[swift-6.4-fcs][upstream-tag]）。
+- 对应的简体中文翻译：
+  - Swift 6.4（当前版本，可在 [doc.swiftgg.team][site] 阅读）
   - Swift 5.x 及更早版本 (可在 [GitBook][legacy-documentations] 上阅读)
 
 ## 如何贡献
 
-1. 首先，将此仓库 fork 到您的账户。在 issues 中认领标记为 `Swift x translation` 的翻译任务。在您 fork 的仓库中创建与 issue 对应的分支，将源分支设置为当前正在翻译的 Swift 版本 (例如，swift-6-beta-translation)。
+1. 首先，将此仓库 fork 到您的账户。在 issues 中认领标记为 `Swift x translation` 的翻译任务。在您 fork 的仓库中基于 `main` 创建与 issue 对应的分支。
 
 2. 通过从 Swift.org 下载 toolchain 或安装 Xcode 来安装 `docc` 命令行工具。
 
@@ -90,9 +83,9 @@ We extend our heartfelt thanks to all our contributors. You can find the [list o
 > 确保您的 shell 的 `PATH` 环境变量包含该目录。
 >
 > 如果您通过下载 Xcode 安装了 DocC，
-> 请运行 `xcrun docc preview swift-6.docc`。
+> 请运行 `xcrun docc preview TSPL.docc`。
 
-3. 按照下面的术语表和 [SwiftGG 排版指南][swiftgg-style-guide] 将原始 Markdown 文件的内容替换为您的中文翻译。通过 Pull Request 提交您的翻译。经 SwiftGG 成员验证后，将合并到当前的翻译分支。
+3. 按照下面的术语表和 [SwiftGG 排版指南][swiftgg-style-guide] 将原始 Markdown 文件的内容替换为您的中文翻译。通过 Pull Request 提交您的翻译。经 SwiftGG 成员验证后，将合并到 `main` 分支。
 
 ## 参与成员
 
@@ -194,7 +187,8 @@ We extend our heartfelt thanks to all our contributors. You can find the [list o
 
 [published]: https://docs.swift.org/swift-book/documentation/the-swift-programming-language/
 [docc]: https://github.com/apple/swift-docc
-[11a2b29]: https://github.com/swiftlang/swift-book/commit/11a2b29983e9401c179d6269c9becc1256b11bc6
+[upstream-tag]: https://github.com/swiftlang/swift-book/tree/swift-6.4-fcs
+[site]: https://doc.swiftgg.team/documentation/the-swift-programming-language/
 [legacy-documentations]: https://swiftgg.gitbook.io/swift/
-[swiftgg-style-guide]: https://github.com/SwiftGGTeam/translation/blob/master/SwiftGG%20排版指南.md
-[contributors]: https://github.com/SwiftGGTeam/the-swift-programming-language-in-chinese/blob/gh-pages/source/contributors.md
+[swiftgg-style-guide]: https://web.archive.org/web/20240222185517/https://github.com/SwiftGGTeam/translation/blob/master/SwiftGG%20%E6%8E%92%E7%89%88%E6%8C%87%E5%8D%97.md
+[contributors]: https://github.com/SwiftGGTeam/the-swift-programming-language-in-chinese/graphs/contributors
